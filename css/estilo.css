@@ -1,0 +1,65 @@
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    padding-top: 56px;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Evita que el logo desborde en pantallas angostas */
+.navbar-brand {
+    font-size: 0.92rem;
+    white-space: nowrap;
+}
+
+@media (min-width: 576px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+}
+
+.hero-gym {
+    min-height: 85vh;
+    padding-top: 85px;
+    padding-bottom: 50px;
+    background: linear-gradient(rgba(18, 18, 18, 0.78), rgba(18, 18, 18, 0.88)),
+                url('https://img.magnific.com/foto-gratis/vista-angulo-hombre-musculoso-irreconocible-preparandose-levantar-barra-club-salud_637285-2497.jpg?semt=ais_hybrid&w=740&q=80') center / cover no-repeat;
+}
+
+.bg-dark {
+    background-color: #121212 !important;
+}
+
+.bg-secondary-dark {
+    background-color: #1e1e1e !important;
+}
+
+.galeria-img {
+    width: 100% !important;
+    height: 250px !important;
+    object-fit: cover !important;
+    object-position: center;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+#galeria .galeria-img:hover {
+    transform: scale(1.03);
+}
+
+@media (max-width: 576px) {
+    .hero-gym h1 {
+        font-size: 1.85rem;
+    }
+
+    .galeria-img {
+        height: 210px !important;
+    }
+}
